@@ -1,0 +1,9 @@
+streamlit
+google-genai
+openai
+pandas
+pillow
+pydantic
+python-dotenv
+openpyxl
+pytest
